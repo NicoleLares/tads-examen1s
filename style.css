@@ -1,0 +1,22 @@
+/* Estilos para la imagen */
+#image {
+    transition: all 0.3s ease;
+    /* Mantener proporción del SVG y evitar que se distorsione */
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    display: inline-block;
+    /* Ajuste fino: si quieres que el contenedor limite tamaño, puedes añadir un max-width en #image-container */
+}
+
+/* (Opcional) limitar tamaño del contenedor para que la imagen no crezca demasiado en pantallas grandes */
+#image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* max-width opcional - descomenta/ajusta si lo deseas */
+    /* max-width: 700px; */
+    margin-left: auto;
+    margin-right: auto;
+}
